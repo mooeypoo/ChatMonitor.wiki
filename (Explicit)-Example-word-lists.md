@@ -2,7 +2,7 @@
 
 The lists are prewritten in yaml-list format so admins can immediately copy/paste those into their ChatMonitor word list config files, as-is. Please note that some entries are surrounded by quotes, when needed, to adhere to yaml specs.
 
-If you have suggestions for corrections or additions, please submit an issue.
+If you have suggestions for corrections or additions, [please submit an issue](https://github.com/mooeypoo/ChatMonitor/issues/new?template=additions-edits-for-the-default-curse-word-entries.md&title=%5BWord+list%5D+).
 
 # Resource
 
