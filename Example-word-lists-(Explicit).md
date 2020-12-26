@@ -24,7 +24,8 @@ Example:
 # Common curse words
 
 ```yaml
-- ahole
+# Cover 'ahole*'
+- \bahole
 # Cover 'anus' as a word, but not as part of other words
 - \banus\b
 # Cover 'ass' on its own, never 'assassin' or 'bass', but add specific bad word examples like 'assface'
@@ -34,4 +35,44 @@ Example:
 - \bassh0le
 - \bash0le
 - \bashole
+- \basswipe
+- \bazzhole
+- \bbastard
+- \bbasterdz",
+- \bbiatch
+- \bbitch
+# Cover the combination of both words with any separator, or no separator
+- \bblow\s*\S?\s*job\b
+- \bbutthole\b
+- \bbuttwipe\b
+- c0ck
+- c0k
+# Cover the combination of both words with any separator, or no separator
+- \bcarpet\s*\S?\s*muncher\b
+- \bclit\b
+- \bcocks?\b
+- \bcock\s*\S?\s*head\b
+- \bcock\s*\S?\s*sucker\b
+- \bcrap\b
+- \bcum\b
+# Cover anything that starts with the word
+- \bcunt
+# Cover the word itself (not as part of other words) but add specific examples after
+- \bdick\b
+- \bdick\s*\S?\s*head\b
+# Cover 'dildo' / 'dilldo' / 'dildos' and its 'dild0' alternative
+- \bdill?dos?\b
+- \bdill?d0s?\b
+- \bdyke\b
+# Match the word "fuck" as is (inside anything) or with spaces, dots, underlines or dashes between the letters
+- f[\._-\s]*u[\._-\s]*c[\._-\s]*k
+# Match standalone word iterations of 'fag'. This is very inclusive and may produce false-positives
+# this includes 'fag1t', fag0t, etc
+- \bfagg?(ie)?([oei01]t)?y?[sz]?\b
+# Common iterations on "fuck" (fuk/fukah/fukkin) - as individual words
+- \bfukk?(ing?|ah?)?\b
+# Match "jackoff"/"jerkoff" with or without spaces between the words
+- \bjack\s*\S?\s*off\b
+- \bjerk\s*\S?\s*off\b
 ```
+
