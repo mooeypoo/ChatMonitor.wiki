@@ -25,7 +25,9 @@ Example:
 
 ```yaml
 # Cover 'ahole*'
-- \bahole
+- \baholes?\b
+- \basshats?\b
+- \bassh[0o]les?\b
 # Cover 'anus' as a word, but not as part of other words
 - \banus\b
 # Cover 'ass' on its own, never 'assassin' or 'bass', but add specific bad word examples like 'assface'
@@ -70,6 +72,7 @@ Example:
 # Match "jackoff"/"jerkoff" with or without spaces between the words
 - \bjack\s*\S?\s*off\b
 - \bjerk\s*\S?\s*off\b
+- \bjerk\s*\S?\s*face\b
 - \bkunts?\b
 - \blezzian\b
 - \d[i1]psh[i1]ts?\b
@@ -103,5 +106,6 @@ Example:
 - \bxxx\b
 - \bx\s*\S?\s*rated\b
 - \bcl[1i]t\b
+
 ```
 
