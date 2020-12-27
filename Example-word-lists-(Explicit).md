@@ -63,7 +63,7 @@ Example:
 - \bdill?d0s?\b
 - \bdyke\b
 # Match the word "fuck" as is (inside anything) or with spaces, dots, underlines or dashes between the letters
-- f[\._-\s]*u[\._-\s]*c[\._-\s]*k
+- f[\._\-\s]*u[\._\-\s]*c[\._\-\s]*k
 # Match standalone word iterations of 'fag'. This is very inclusive and may produce false-positives
 # this includes 'fag1t', fag0t, etc
 - \bfagg?(ie)?([oei01]t)?y?[sz]?\b
