@@ -30,17 +30,13 @@ Example:
 - \banus\b
 # Cover 'ass' on its own, never 'assassin' or 'bass', but add specific bad word examples like 'assface'
 - \bass\b
-- \bassface
-- \basshole
-- \bassh0le
-- \bash0le
-- \bashole
-- \basswipe
-- \bazzhole
-- \bbastard
-- \bbasterdz",
-- \bbiatch
-- \bbitch
+- \bass\s*\S?\s*face
+- \bass?\s*\S?\s*h[o0]le
+- \bass\s*\S?\s*w[1i]pex
+- \bazzh[o0]le
+- \bbast[ae]rd
+# Iterations of "bitch"
+- \bb[1i]a?tch
 # Cover the combination of both words with any separator, or no separator
 - \bblow\s*\S?\s*job\b
 - \bbutthole\b
@@ -74,5 +70,38 @@ Example:
 # Match "jackoff"/"jerkoff" with or without spaces between the words
 - \bjack\s*\S?\s*off\b
 - \bjerk\s*\S?\s*off\b
+- \bkunts?\b
+- \blezzian\b
+- \d[i1]psh[i1]ts?\b
+- \bmass?t[ue]rbai?t(e|[i1]ng|er)\b
+- \bn[1i]gg?(er|a|ah|ur)\b
+- \borgas[iu]?m\b
+- \bpe+n[1iua]s+\b
+# This is fairly inclusive; would also fit things like "pinus" and "penus" and "pin1s"
+- \bp[ei]+n[1iu]+s+\b
+# Ph-prefix iterations of 'fuck'
+- \bphuck(er|[1i]ng)?\b
+- \bphukk?(er|[1i]ng)\b
+- \bpuss(y|ee?)\b
+- \bretard(ed)?\b
+- \bscank\b
+- \bsc?hlong\b
+- \bsemen\b
+- \bsex(y|ing)?\b,
+# Iterations on 'shit'
+- \bsh[i1]tt?(er|y|[1i]ng|z|s)\b
+- \bskank(s|e?y)?\b
+- \bslutt?(s|z|y)?\b
+- \bt[1i]ts?\b
+- \bturds?\b
+# Iterations and misspellings of vagina
+- \bva[gj][1i]+na\b
+- \bvulva\b
+# Iterations and misspellings of whore
+- \bwh[o0]+r(e*|3|[1i]ng)?\b
+# Versions of xxx and x-rated
+- \bxxx\b
+- \bx\s*\S?\s*rated\b
+- \bcl[1i]t\b
 ```
 
