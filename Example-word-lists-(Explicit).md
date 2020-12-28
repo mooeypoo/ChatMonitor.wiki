@@ -34,11 +34,11 @@ Example:
 - \bass\b
 - \bass\s*\S?\s*face
 - \bass?\s*\S?\s*h[o0]le
-- \bass\s*\S?\s*w[1i]pex
+- \bass\s*\S?\s*w[1!i]pex
 - \bazzh[o0]le
 - \bbast[ae]rd
 # Iterations of "bitch"
-- \bb[1i]a?tch
+- \bb[1!i]a?tch
 # Cover the combination of both words with any separator, or no separator
 - \bblow\s*\S?\s*job\b
 - \bbutthole\b
@@ -77,14 +77,14 @@ Example:
 - \blezzian\b
 - \d[i1]psh[i1]ts?\b
 - \bmass?t[ue]rbai?t(e|[i1]ng|er)\b
-- \bn[1i]gg?(er|a|ah|ur)\b
+- \bn[1!i]gg?(er|a|ah|ur)\b
 - \borgas[iu]?m\b
 - \bpe+n[1iua]s+\b
 # This is fairly inclusive; would also fit things like "pinus" and "penus" and "pin1s"
 - \bp[ei]+n[1iu]+s+\b
 # Ph-prefix iterations of 'fuck'
-- \bphuck(er|[1i]ng)?\b
-- \bphukk?(er|[1i]ng)\b
+- \bphuck(er|[1!i]ng)?\b
+- \bphukk?(er|[1!i]ng)\b
 - \bpuss(y|ee?)\b
 - \bretard(ed)?\b
 - \bscank\b
@@ -92,20 +92,21 @@ Example:
 - \bsemen\b
 - \bsex(y|ing)?\b,
 # Iterations on 'shit'
-- \bsh[i1]tt?(er|y|[1i]ng|z|s)\b
+- \bsh[i1!]tt?(er|y|[!1i]ng|z|s)\b
+- \bsh[i1!]t[\._\-\s]*face\b
 - \bskank(s|e?y)?\b
 - \bslutt?(s|z|y)?\b
-- \bt[1i]ts?\b
+- \bt[1!i]ts?\b
 - \bturds?\b
 # Iterations and misspellings of vagina
-- \bva[gj][1i]+na\b
+- \bva[gj][1!i]+na\b
 - \bvulva\b
 # Iterations and misspellings of whore
-- \bwh[o0]+r(e*|3|[1i]ng)?\b
+- \bwh[o0]+r(e*|3|[1!i]ng)?\b
 # Versions of xxx and x-rated
 - \bxxx\b
 - \bx\s*\S?\s*rated\b
-- \bcl[1i]t\b
+- \bcl[1i!]+t\b
 
 ```
 
